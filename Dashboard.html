@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard - Learnia</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <style>
+        .dashboard-hero {
+            padding: 120px 0 60px;
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: white;
+            text-align: center;
+            margin-bottom: 50px;
+            border-bottom-left-radius: 50px;
+            border-bottom-right-radius: 50px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- background circles -->
+    <div class="bg-circle circle1"></div>
+    <div class="bg-circle circle2"></div>
+    <div class="bg-circle circle3"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" role="navigation">
+        <div class="container-fluid">
+            <a class="navbar-brand beauty" href="index.html">
+                <i class="fas fa-graduation-cap"></i> Learnia
+            </a>
+            <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <div class="navbar-nav ms-auto">
+                    <a href="index.html#home" class="nav-link">Home</a>
+                    <a href="index.html#tracks" class="nav-link">Tracks</a>
+                    <a href="Dashboard.html" class="nav-link active">Dashboard</a>
+                </div>
+                <button class="btn btn-theme-toggle ms-3" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="dashboard-hero">
+        <div class="container">
+            <h1>My Dashboard</h1>
+            <p>Track your progress and continue learning</p>
+        </div>
+    </header>
+
+    <div class="container mb-5">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <button onclick="window.history.back()" class="btn-back mb-0">
+                <i class="fas fa-arrow-left"></i> Back
+            </button>
+            <div class="dashboard-tabs">
+                <button class="tab-btn active" data-filter="all">All</button>
+                <button class="tab-btn" data-filter="in-progress">On Progress</button>
+                <button class="tab-btn" data-filter="completed">Completed</button>
+            </div>
+        </div>
+
+        <div class="course-list animate-on-scroll">
+            <div class="course-list-header d-none d-md-grid">
+                <span>Course Name</span>
+                <span>Progress</span>
+                <span>Status</span>
+                <span></span>
+            </div>
+
+            <!-- Python -->
+            <div class="course-list-item">
+                <div class="course-info">
+                    <div class="course-icon icon-python">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <div class="course-details">
+                        <h4>Python Programming</h4>
+                        <p>20 Modules • 15 hours</p>
+                    </div>
+                </div>
+                <div class="progress-wrapper pe-md-4">
+                    <div class="progress-text">
+                        <span>15 Modules left</span>
+                        <span>75%</span>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar-fill" style="width: 75%"></div>
+                    </div>
+                </div>
+                <div>
+                    <span class="status-badge status-in-progress">
+                        <i class="far fa-clock"></i> In Progress
+                    </span>
+                </div>
+                <div class="text-end">
+                    <button class="btn btn-sm btn-outline-primary"><i class="fas fa-ellipsis-v"></i></button>
+                </div>
+            </div>
+
+            <!-- HTML -->
+            <div class="course-list-item">
+                <div class="course-info">
+                    <div class="course-icon icon-html">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <div class="course-details">
+                        <h4>HTML Mastery</h4>
+                        <p>12 Modules • 21 hours</p>
+                    </div>
+                </div>
+                <div class="progress-wrapper pe-md-4">
+                    <div class="progress-text">
+                        <span>1 Modules left</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar-fill" style="width: 90%"></div>
+                    </div>
+                </div>
+                <div>
+                    <span class="status-badge status-in-progress">
+                        <i class="far fa-clock"></i> In Progress
+                    </span>
+                </div>
+                <div class="text-end">
+                    <button class="btn btn-sm btn-outline-primary"><i class="fas fa-ellipsis-v"></i></button>
+                </div>
+            </div>
+
+            <!-- CCNA -->
+            <div class="course-list-item">
+                <div class="course-info">
+                    <div class="course-icon icon-net">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <div class="course-details">
+                        <h4>CCNA Networking</h4>
+                        <p>30 Modules • 45 hours</p>
+                    </div>
+                </div>
+                <div class="progress-wrapper pe-md-4">
+                    <div class="progress-text">
+                        <span>30 Modules</span>
+                        <span>100%</span>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar-fill" style="width: 100%"></div>
+                    </div>
+                </div>
+                <div>
+                    <span class="status-badge status-completed">
+                        <i class="fas fa-check-circle"></i> Completed
+                    </span>
+                </div>
+                <div class="text-end">
+                    <button class="btn btn-sm btn-outline-primary"><i class="fas fa-ellipsis-v"></i></button>
+                </div>
+            </div>
+
+            <!-- JavaScript -->
+            <div class="course-list-item">
+                <div class="course-info">
+                    <div class="course-icon icon-js">
+                        <i class="fab fa-js"></i>
+                    </div>
+                    <div class="course-details">
+                        <h4>JavaScript Essentials</h4>
+                        <p>25 Modules • 30 hours</p>
+                    </div>
+                </div>
+                <div class="progress-wrapper pe-md-4">
+                    <div class="progress-text">
+                        <span>10 Modules left</span>
+                        <span>60%</span>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar-fill" style="width: 60%"></div>
+                    </div>
+                </div>
+                <div>
+                    <span class="status-badge status-in-progress">
+                        <i class="far fa-clock"></i> In Progress
+                    </span>
+                </div>
+                <div class="text-end">
+                    <button class="btn btn-sm btn-outline-primary"><i class="fas fa-ellipsis-v"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer mt-5">
+        <div class="container text-center">
+            <p>&copy; 2026 Learnia. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+        // Animation for progress bars on load
+        document.addEventListener('DOMContentLoaded', () => {
+            const bars = document.querySelectorAll('.progress-bar-fill');
+            bars.forEach(bar => {
+                const width = bar.style.width;
+                bar.style.width = '0';
+                setTimeout(() => {
+                    bar.style.width = width;
+                }, 300);
+            });
+        });
+    </script>
+</body>
+
+</html>
